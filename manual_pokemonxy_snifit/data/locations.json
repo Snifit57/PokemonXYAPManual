@@ -1,0 +1,4840 @@
+[
+  {
+    "name": "Become Chamion",
+    "region": "Victory Road 2",
+    "victory": true,
+    "category": [
+      "Pokemon League",
+      "(Goal)"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Vaniville Town - Potion from Mom",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Aquacorde Town - Shopkeeper next to fountain",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Starting Zones",
+    "name": "Route 2 - Poké Balls from Calem/Serena",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune Forest - Item next to entrance",
+    "region": "Starting Zones",
+    "category": [
+      "Santalune Forest"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune Forest - Item in SW 1",
+    "region": "Starting Zones",
+    "category": [
+      "Santalune Forest"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune Forest - Item in SW 2",
+    "region": "Starting Zones",
+    "category": [
+      "Santalune Forest"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune Forest - Paralyze Heal from Shauna",
+    "region": "Starting Zones",
+    "category": [
+      "Santalune Forest"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune Forest - Gift for speaking to Calem/Serena",
+    "region": "Starting Zones",
+    "category": [
+      "Santalune Forest", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune Forest - Item down narrow path past Lass",
+    "region": "Starting Zones",
+    "category": [
+      "Santalune Forest"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune Forest - Item just before exit",
+    "region": "Starting Zones",
+    "category": [
+      "Santalune Forest"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Starting Zones",
+    "name": "Route 3 - Item down West ledges",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Starting Zones",
+    "name": "Route 3 - Item past Cut bush",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "region": "Starting Zones",
+    "name": "Route 3 - Item across pond (Surf)",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Santalune City - Boy in house NE of PC",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune City - X-Attacks from man in Trainers School",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune City - X-Defenses from man in Trainers School",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune City - Hidden Item on NW restaurant patio 1",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Santalune City - Hidden Item on NW restaurant patio 2",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Santalune City - Hidden Item on NW restaurant patio 3",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Santalune City - Roller Skates from Roller Skater Rinka",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities", "Roller Skates"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune City Gym - Bug Badge",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune City Gym - TM from Viola",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Santalune City - EXP Share from Alexa",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Item in SW hedge maze 1",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Item in SW hedge maze 2",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Hidden Item in SW hedge maze",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 4 - Item in SE hedge maze 1",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Item in SE hedge maze 2",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Hidden Item in top bush North of fountain",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 4 - Item in North Center",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Item in NW Corner",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Hidden Item in NW hedge maze",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 4 - Item NE Corner",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 4 - Hidden Item in NE hedge maze",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 4 - TM from Sina and Dexio",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose South Blvd - Mega Stone from Sycamore",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Mega Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose South Blvd- Scientist on 2F of Sycamore's Lab",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose South Blvd - Girl on 1F of building West of Route 5 gate",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose South Blvd - Man on 2F of building West of Route 5 gate",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose South Blvd - Other Man on 2F of building West of Route 5 gate",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose South Blvd - Skate Trick from Skater in Westernmost building",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Skate Tricks"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose South Blvd - Buy TM78 in PC",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Lumiose South Blvd - Buy TM76 in PC",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Lumiose South Blvd - Buy TM75 in PC",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Lumiose South Blvd - Buy TM11 in PC",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Lumiose South Blvd - Buy TM18 in PC",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Lumiose Estival Ave - Skate Trick from Skater in cafe",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "Skate Tricks"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose Vert Plaza - Skate Trick from Skater by monument",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "Skate Tricks"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose North Blvd - Battle Girl on 3F of building West of Route 14",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose North Blvd - Woman on 3F of building West of Route 14",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose Vert Plaza - Skate Trick from Skater by Hotel Richissime",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "Skate Tricks"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose North Blvd - Girl on 4F of building West of Route 16",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose Autumnal Ave - Schoolgirl in Poke Ball Boutique",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose Autumnal Ave - Item from Lysandre in red cafe",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lumiose City Gym - Voltage Badge",
+    "region": "Lumiose N",
+    "category": [
+      "Central Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Lumiose N",
+    "name": "Lumiose City Gym - TM from Clemont",
+    "category": [
+      "Central Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Defeat Clemont",
+    "region": "Lumiose N",
+    "victory": true,
+    "category": [
+      "Central Kalos Cities",
+      "(Goal)"
+    ],
+    "requires": "|@Badges:5|"
+  },
+  {
+    "name": "Route 5 - Item East of skate park (Skates)",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "name": "Route 5 - Hidden Item in center of bowl in skate park",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 5 - Item South of Twins through grass",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 5 - Honey from Trevor",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 5 - Hidden Item on rock West of skate park",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 5 - Item West of skate park (Skates)",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "name": "Route 5 - Berry from berry tree (Skates)",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Berry Trees"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "name": "Route 5 - Item South of center purple flower patch",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 5 - Item in NW past circling skaters (Skates)",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "name": "Route 5 - Item past top Cut bush",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 5 Backgroundsanity - Green Berry Tree",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 5 Backgroundsanity - Purple Berry Tree",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 5 Backgroundsanity - Tall Grass",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Camphrier Town - Item in SW corner down ledge",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Camphrier Town - Item South of town",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Camphrier Town - Hidden Item in bush down path South of town",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },  
+  {
+    "name": "Camphrier Town - Man SW of PC",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Camphrier Town - TM from girl West of fountain",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Camphrier Town - Hidden Item in bush NW of fountain",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Camphrier Town - Boy in hotel lobby",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Camphrier Town - TM from Punk Girl in NE House",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Camphrier Town - Item on 2F of Shabboneau Castle",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 Center - Item down narrow path immediately West",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 Center - Hidden Item on West bush 5 trees South of North exit",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 6 West - Item in NW up small hill",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 West - Item in NE grass clearing",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 West - Berry from berry tree",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Berry Trees"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 West - Item in SW corner",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 East - Item in NE",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 East - Item in NW strip of grass clearing",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 East - Item in SE grass clearing",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 East - Item in SW (watch out for the ledge)",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 6 East - Hidden Item at end of East center alcove",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 6 Backgroundsanity - Green Berry Tree",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 6 Backgroundsanity - Purple Berry Tree",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 6 Backgroundsanity - Tall Grass",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Parfum Palace Entrance - Berry from Tourist",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace Entrance - Item in NW corner",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace 2F - Item on fireplace in Westernmost room",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace Courtyard - Item in SW hedge maze 1",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace Courtyard - Hidden Item in SW hedge maze left eye",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Parfum Palace Courtyard - Item in SW hedge maze 2",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace Courtyard - Item in SE hedge maze",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace Courtyard - Item along East edge",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace Courtyard - Hidden Item in NE hedge maze left eye",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Parfum Palace Courtyard - Item in NW corner",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace Courtyard - Hidden Item on North edge of center fountain",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Parfum Palace - TM from Butler",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Parfum Palace - Poke Flute from Butler",
+    "region": "Lumiose S",
+    "category": [
+      "Parfum Palace"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Oran Berries from man in berry fields",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Pecha Berries from man in berry fields",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Sprinklotad from man in berry fields",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Item in SW corner of berry fields",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Item up narrow path next to bridge",
+    "region": "Lumiose S",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Item SE of Battle Chateau",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Item SW of Battle Chateau",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Item South of Connecting Cave entrances",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 7 - Berry from berry tree",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes", "Berry Trees"
+    ],
+    "requires": []
+  },  
+  {
+    "name": "Route 7 - Item past Cut bush in West",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 7 Backgroundsanity - Green Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 7 Backgroundsanity - Purple Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 7 Backgroundsanity - Tall Grass",
+    "region": "Ambrette",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "region": "Ambrette",
+    "name": "Connecting Cave - TM from Backpacker",
+    "category": [
+      "Connecting Cave", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Geosenge",
+    "name": "Connecting Cave - Item behind Strength rock",
+    "category": [
+      "Connecting Cave"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Connecting Cave Backgroundsanity - Cave Spiky Rock",
+    "region": "Ambrette",
+    "category": [
+      "Connecting Cave", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Connecting Cave Backgroundsanity - Thin Rock",
+    "region": "Ambrette",
+    "category": [
+      "Connecting Cave", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Water Moves:1|"
+  },
+  {
+    "name": "Route 8 Upper - Hidden Item on rock North of Connecting Cave",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 8 Upper - Item in West side ledge maze",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 8 Upper - Item past Strength rock next to flowers",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 8 Upper - Hidden Item next to tip of jutting out cliff",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 8 Upper - Item next to jumping rock puzzle",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 8 Upper - Item down path next to Ambrette Town PC",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 8 Upper Backgroundsanity - Yellow Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 8 Upper Backgroundsanity - Mountain Spiky Rock",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Route 8 Upper Backgroundsanity - Round Rock",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Fire Moves:1|"
+  },
+  {
+    "name": "Route 8 Lower - Hidden Item 9 steps South of rock close to berry tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 8 Lower - Hidden Item on rock directly North of stairs",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 8 Lower - Hidden Item SW of berry tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 8 Lower - Berry from berry tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Berry Trees"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 8 Lower - Hidden Item SW of Dowsing Machine Swimmer",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 8 Lower - Item on small island in NW (Surf)",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 8 Lower - Hidden Item 5 (Surf)",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 8 Lower - Dowsing Machine from Swimmer",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Rhyhorn License|"
+  },
+  {
+    "name": "Route 8 Lower Backgroundsanity - Red Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Route 8 Lower Backgroundsanity - Pink Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Route 8 Lower Backgroundsanity - Sand Pile",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Ambrette Town - TM94 Rock Smash from Girl South of Aquarium",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ambrette Town - Hidden Item in SW corner",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Ambrette Town - TM from Beauty in Hotel",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ambrette Town - Old Rod from Fisherman in Aquarium",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ambrette Town - Beauty in gate to Route 9",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ambrette Town - Item on beach below town",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ambrette Town - Hidden Item on beach SW of Rock Smash rocks",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Ambrette Town - Aerodactylite from Scientist",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "Mega Items"
+    ],
+    "requires": "|Rhyhorn License|"
+  },
+  {
+    "name": "Ambrette Town Backgroundsanity - Red Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Ambrette Town Backgroundsanity - Pink Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Ambrette Town Backgroundsanity - Sand Pile",
+    "region": "Ambrette",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Route 9 - Item up stairs North of Rhyhorn path",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 9 - Item up stairs South of Rhyhorn path",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 9 - Item down narrow path South of Rhyhorn path",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 9 - Hidden Item on small rock NE of Ranger",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 9 - Item South of Glittering Cave entrance",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 9 Backgroundsanity - Yellow Berry Tree",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 9 Backgroundsanity - Mountain Spiky Rock",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Route 9 Backgroundsanity - Round Rock",
+    "region": "Glittering Cave",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Fire Moves:1|"
+  },
+  {
+    "name": "Glittering Cave - Item at end of second detour",
+    "region": "Glittering Cave",    
+    "category": [
+      "Glittering Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Glittering Cave - Item at end of third detour",
+    "region": "Glittering Cave",    
+    "category": [
+      "Glittering Cave"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Glittering Cave",
+    "name": "Glittering Cave - Item South of Fossil Assistant",
+    "category": [
+      "Glittering Cave"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Glittering Cave",
+    "name": "Glittering Cave - Fossil from Fossil Assistant",
+    "category": [
+      "Glittering Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Glittering Cave Backgroundsanity - Mossy Rock",
+    "region": "Glittering Cave",
+    "category": [
+      "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "region": "Lumiose S",
+    "name": "Mega Venusaur, Charizard, or Blastoise",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Venusaurite| AND |Blastoisinite| AND (|Charizardite X| OR |Charizardite Y|)"
+  },
+  {
+    "name": "Mega Kangaskhan",
+    "region": "Glittering Cave",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Kangaskhanite| AND |Mega Ring|"
+  },
+  {
+    "name": "Mega Pinsir",
+    "region": "Coumarine",
+    "category": [
+      "Mega Evolutions", "X Exclusive Megas"
+    ],
+    "requires": "|Mega Ring| AND |Pinsirite|"
+  },
+  {
+    "name": "Mega Gyarados",
+    "region": "Starting Zones",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Gyaradosite| and (|Old Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Mega Aerodactyl",
+    "region": "Glittering Cave",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Aerodactylite| AND |TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Mega Ampharos",
+    "region": "Coumarine",
+    "category": [
+      "Mega Evolutions", "Rare Megas"
+    ],
+    "requires": "|Mega Ring| AND |Ampharosite|"
+  },
+  {
+    "name": "Mega Heracross",
+    "region": "Coumarine",
+    "category": [
+      "Mega Evolutions", "Y Exclusive Megas"
+    ],
+    "requires": "|Mega Ring| AND |Heracronite|"
+  },
+  {
+    "name": "Mega Houndoom",
+    "region": "Geosenge",
+    "category": [
+      "Mega Evolutions", "X Exclusive Megas"
+    ],
+    "requires": "|Mega Ring| AND |Houndoominite|"
+  },
+  {
+    "name": "Mega Tyranitar",
+    "region": "Snowbelle",
+    "category": [
+      "Mega Evolutions", "Y Exclusive Megas", "Async"
+    ],
+    "requires": "|Mega Ring| AND |Tyranitarite|"
+  },
+  {
+    "name": "Mega Gardevoir",
+    "region": "Lumiose S",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Gardevoirite|"
+  },
+  {
+    "name": "Mega Mawile",
+    "region": "Glittering Cave",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Mawilite|"
+  },
+  {
+    "name": "Mega Aggron",
+    "region": "Snowbelle",
+    "category": [
+      "Mega Evolutions", "X Exclusive Megas", "Async"
+    ],
+    "requires": "|Mega Ring| AND |Aggronite|"
+  },
+  {
+    "name": "Mega Medicham",
+    "region": "Ambrette",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Medichamite|"
+  },
+  {
+    "name": "Mega Manectric",
+    "region": "Geosenge",
+    "category": [
+      "Mega Evolutions", "Y Exclusive Megas"
+    ],
+    "requires": "|Mega Ring| AND |Manectite|"
+  },
+  {
+    "name": "Mega Absol",
+    "region": "Ambrette",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Absolite|"
+  },
+  {
+    "name": "Mega Garchomp",
+    "region": "Coumarine",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Garchompite|"
+  },
+  {
+    "name": "Mega Lucario",
+    "region": "Starting Zones",
+    "category": [
+      "Mega Evolutions", "Megas"
+    ],
+    "requires": "|Mega Ring| AND |Lucarionite|"
+  },
+  {
+    "name": "Mega Abomasnow",
+    "region": "Dendimille",
+    "category": [
+      "Mega Evolutions", "Megas", "Async"
+    ],
+    "requires": "|Mega Ring| AND |Abomasite| AND |Mamoswine License|"
+  },
+  {
+    "name": "Cyllage City - Evolution Item from Chef in Southernmost house",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - Hidden Item on rock behind Southernmost house",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Cyllage City - Get Bike from shop",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - Berries from girl in house behind PC for completing quiz",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - TM from Male Tourist in hotel",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - TM from Female Tourist in hotel",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - Maid on 2F of hotel",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - Hidden Item in middle of road West of big hill",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Cyllage City - Item behind benches South of big hill",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - HM from Grant",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - Hidden Item on small rock in front of Gym",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Cyllage City - Item down dirt ramp West of Gym",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - Item on dirt path halfway down big hill",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City - Hidden Item on rock on Northern sandbar",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Cyllage City - Boy in house on island (Surf)",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Cyllage City Gym - Cliff Badge",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City Gym - TM from Grant",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cyllage City Backgroundsanity - Red Berry Tree",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Cyllage City Backgroundsanity - Pink Berry Tree",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Cyllage City Backgroundsanity - Sand Pile",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Route 10 - Berry from berry tree",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Berry Trees"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 10 - Hidden Item on Southwesternmost rock past Strength rock",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 10 - Item past Strength rocks",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge|"
+  },  
+  {
+    "name": "Route 10 - Item in SE corner of South rock-bordered field",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 10 - Item in NW corner of South rock-bordered field",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 10 - Hidden Item in NE corner of South rock-bordered field",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 10 - Hidden Item in SE corner of Center rock-bordered field",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 10 - Item near NW corner of Center rock-bordered field",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 10 Backgroundsanity - Green Berry Tree",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 10 Backgroundsanity - Purple Berry Tree",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 10 Backgroundsanity - Tall Grass",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Geosenge Town - TM from Monsieur in PC",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Geosenge Town - Item in SW corner",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Geosenge Town - Item behind hotel",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Geosenge Town - Scientist in house NW of PC",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 11 - Berry from berry tree",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Routes", "Berry Trees"
+    ],
+    "requires": []
+  },  
+  {
+    "name": "Route 11 - Hidden Item on crystal next to berry tree",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 11 - Item North of berry tree past Cut bush",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },  
+  {
+    "name": "Route 11 - Item SE of Reflection Cave entrance",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 11 - Hidden Item on small crystal up stairs in SE",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 11 Backgroundsanity - Green Berry Tree",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 11 Backgroundsanity - Purple Berry Tree",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 11 Backgroundsanity - Tall Grass",
+    "region": "Geosenge",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Reflection Cave - 1F Item at end of Northernmost branch",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - 1F Item at end of narrow path NE of Route 11 exit",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - 1F Item in South on hill",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - B1F Item East of stairs to 1f",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - B1F TM from Tierno",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - B1F Item in South on hill",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - B1F Item in NE corner",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - B1F Item in NW corner",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - B2F Item North of stairs to B1F",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Reflection Cave - B2F Item through passage in NW",
+    "region": "Shalour",
+    "category": [
+      "Reflection Cave"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Shalour City - Madame in house West of PC for pkmn w/ high friendship",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Shalour City - Hidden Item behind bench in front of Gym",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Shalour City - Intriguing Stone from Tierno",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Shalour City - Hidden Item on rock on beach West of photo spot",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Shalour City - Item in front of wall around Tower of Mastery",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Shalour City - Hidden Item on bush East of Tower of Mastery entrance",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Shalour City - Buy TM28",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Shalour City - Buy TM84",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Shalour City - Buy TM20",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Shalour City - Buy TM07",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Shalour City - Buy TM37",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Shalour City - Hiker East of PC in exchange for Intriguing Stone",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Shalour City Gym - Rumble Badge",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "name": "Shalour City Gym - TM from Korrina",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "name": "Shalour City - HM from Rival",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": "|Rumble Badge| AND |Roller Skates|"
+  },
+  {
+    "name": "Shalour City Backgroundsanity - Red Berry Tree",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Shalour City Backgroundsanity - Pink Berry Tree",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Shalour City Backgroundsanity - Sand Pile",
+    "region": "Shalour",
+    "category": [
+      "Coastal Kalos Cities", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Tower of Mastery - TM from Ace Trainer",
+    "region": "Shalour",
+    "category": [
+      "Tower of Mastery", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Tower of Mastery - Mega Ring from Korrina",
+    "region": "Shalour",
+    "category": [
+      "Tower of Mastery", "Megas"
+    ],
+    "requires": "|Rumble Badge| AND |Roller Skates|"
+  },
+  {
+    "name": "Tower of Mastery - Lucarionite",
+    "region": "Shalour",
+    "category": [
+      "Tower of Mastery", "Mega Items"
+    ],
+    "requires": "|Rumble Badge| AND |Roller Skates|"
+  },
+  {
+    "name": "Route 12 - Hidden Item in NE corner",
+    "region": "Shalour",    
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 12 - Berry from berry tree",
+    "region": "Shalour",    
+    "category": [
+      "Coastal Kalos Routes", "Berry Trees"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 12 - Hidden Item on small rock on South end of narrow beach",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 12 - TM from Girl in ranch house",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 12 - Item past Cut bush behind ranch house",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 12 - Item NE of ranch past 3 ledges (Skiddo)",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|Skiddo License|"
+  },
+  {
+    "name": "Route 12 - Item East of ranch entrance gate (Skiddo)",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|Skiddo License|"
+  },
+  {
+    "name": "Route 12 - Item past Cut bush South of ranch entrance gate",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },  
+  {
+    "name": "Route 12 - Hidden Item in SW corner of Eastern beach",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 12 - Hidden Item on rock in shallow water NW of Eastern beach",
+    "region": "Coumarine",    
+    "category": [
+      "Coastal Kalos Routes", "Hidden Items"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 12 Backgroundsanity - Red Berry Tree",
+    "region": "Coumarine",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Route 12 Backgroundsanity - Pink Berry Tree",
+    "region": "Coumarine",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Route 12 Backgroundsanity - Sand Pile",
+    "region": "Coumarine",
+    "category": [
+      "Coastal Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "region": "Azure Bay",
+    "name": "Azure Bay - Item on island with arrow shaped grass in East",
+    "category": [
+      "Azure Bay"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Azure Bay - Hidden Item on rock on small island NE of arrow island",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Azure Bay - Item on NE corner of Sea Spirit's Den island",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Azure Bay - Item on long sandbar in NW",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Azure Bay - Hidden Item on rock NW of sign on South side of long sandbar",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Azure Bay - North Item on SW island",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Azure Bay - Hidden Item on rock in center of grass on SW island",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Azure Bay - Center Item on SW island",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Azure Bay - South Item on SW island",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Azure Bay - Ampharosite from Old Man",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay", "Mega Items"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Azure Bay Backgroundsanity - Red Berry Tree",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Azure Bay Backgroundsanity - Pink Berry Tree",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Azure Bay Backgroundsanity - Sand Pile",
+    "region": "Azure Bay",
+    "category": [
+      "Azure Bay", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Lower - Hidden Item on NW post on Western pier",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Lower - Monsieur in house next to lighthouse",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Lower - Berry from unoccupied stall",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Lower - Hidden Item in corner behind unoccupied stall",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Lower - Good Rod from Fisherman",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Lower - TM from Veteran in North for completing quiz",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Lower - HM from Sycamore in monorail station",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City - Man in monorail station",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City - Hidden Item between house and sign West of PC",
+    "category": [
+      "Coastal Kalos Cities", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City - Item on edge of cliff North of PC",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City - Waitress in house South of PC for completing quiz",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City - Punk Guy in Route 13 gate",
+    "category": [
+      "Coastal Kalos Cities", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Gym - Plant Badge",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Coumarine City Gym - TM from Ramos",
+    "category": [
+      "Coastal Kalos Cities"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item just SW of Northern stairs",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Item in NE corner (Skates)",
+    "category": [
+      "Mountain Kalos Routes"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item on rock West of center East building",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item 7 tiles West and 4 North of above item",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item at end of path behind center East building",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Item NE of SE building",
+    "category": [
+      "Mountain Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item on rock South of NW grind rail",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item 9 tiles East and 4 South from above item",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Item past Smashable rock in NW across rail (Skates)",
+    "category": [
+      "Mountain Kalos Routes"
+    ],
+    "requires": "|TM94 (Rock Smash)| AND |Roller Skates|"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item on rock in NW across 2 rails (Skates)",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |Roller Skates|"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - TM past Smashable rock in NW across 2 rails (Skates)",
+    "category": [
+      "Mountain Kalos Routes"
+    ],
+    "requires": "|TM94 (Rock Smash)| AND |Roller Skates|"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item on rock NE of TM (Rock Smash, Skates)",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |TM94 (Rock Smash)| AND |Roller Skates|"
+  },
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Hidden Item on large rock in SW East of bridge",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },  
+  {
+    "region": "Coumarine",
+    "name": "Route 13 - Item West of stairs to Lumiose across rail (Skates)",
+    "category": [
+      "Mountain Kalos Routes"
+    ],
+    "requires": "|Roller Skates|"
+  },
+  {
+    "region": "Lumiose N",
+    "name": "Route 13 - Hidden Item on path East of Lumiose Gate (Rock Smash)",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Lumiose N",
+    "name": "Route 13 - Item on path East of Lumiose Gate (Rock Smash)",
+    "category": [
+      "Mountain Kalos Routes"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Route 13 Backgroundsanity - Yellow Berry Tree",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 13 Backgroundsanity - Mountain Spiky Rock",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Route 13 Backgroundsanity - Round Rock",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Fire Moves:1|"
+  },
+  {
+    "region": "Power Plant",
+    "name": "Power Plant - Item in NE corner of East room",
+    "category": [
+      "Power Plant"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Power Plant",
+    "name": "Power Plant - Full Restores from Dexio after beating Team Flare",
+    "category": [
+      "Power Plant"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Power Plant",
+    "name": "Power Plant - TM from Worker after defeating Team Flare",
+    "category": [
+      "Power Plant", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Power Plant",
+    "name": "Power Plant - Item from Scientist after defeating Team Flare",
+    "category": [
+      "Power Plant", "NPC Items"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Hidden Item in Sandbox",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 14 - Item behind swing set",
+    "region": "Laverre",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Hidden Item on log directly North of Lumiose gate",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Item NE of large grass patch",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Item in West of Southern swamp",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Berry from berry tree",
+    "category": [
+      "Mountain Kalos Routes", "Async", "Berry Trees"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Item in NE behind Cut bush",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },  
+  {
+    "region": "Laverre",
+    "name": "Route 14 - TM from Hex Maniac East of Laverre City entrance",
+    "category": [
+      "Mountain Kalos Routes", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Item across pond East of Laverre City entrance (Surf)",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Item directly South of Laverre City entrance",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Hidden Item on broken tombstone South of House",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Laverre",
+    "name": "Route 14 - Item above ledge South of Scary House",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Laverre City - TM from Boy directly North of Route 14",
+    "region": "Laverre",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Laverre",
+    "name": "Laverre City - Hidden Item on mushroom next to boy",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Laverre",
+    "name": "Laverre City - Item behind clothing shop",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Laverre City - Hidden Item in corner West of Gym",
+    "region": "Laverre",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Laverre City - Hidden Item on shroom next to house NE of Gym",
+    "region": "Laverre",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Laverre City Gym - Gengarite from Hex Maniac",
+    "region": "Laverre",
+    "category": [
+      "Mountain Kalos Cities", "Mega Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Laverre City Gym - Fairy Badge",
+    "region": "Laverre",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Laverre City - TM from Valerie",
+    "region": "Laverre",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Poke Ball Factory Exterior - Hidden Item in NW corner",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Poke Ball Factory Exterior - Hidden Item in West hedge maze 1",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Poke Ball Factory Exterior - Hidden Item in West hedge maze 2",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Poke Ball Factory Exterior - Item in West hedge maze",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Poke Ball Factory",
+    "name": "Poke Ball Factory Exterior - Item in East hedge maze",
+    "category": [
+      "Poke Ball Factory", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Poke Ball Factory Exterior - Hidden Item in East hedge maze",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Poke Ball Factory Interior - Item in NW corner",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Poke Ball Factory Interior - Item SE of center stairs",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Poke Ball Factory Interior - Item North of East stairs",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Poke Ball Factory Interior - Master Ball from President",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Poke Ball Factory Interior - Big Nugget from President",
+    "region": "Poke Ball Factory",
+    "category": [
+      "Poke Ball Factory", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 15 - Item in leaves South of Laverre City gate",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 15 - Item in leaves directly East of Laverre City gate",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 15 - Berry from berry tree",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async", "Berry Trees"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 15 - Hidden Item on North Wall behind berry tree",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 15 - Item in Leaves on NE end of Western river (Surf)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 15 - Hidden Item in leaf pile on NW end of West river (Surf)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 15 - Item in 2nd leaf pile West of Western bridge",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 15 - Item down path through grass next to West bridge",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 15 - Item past cracked wall NE of West bridge (Rock Smash)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Route 15 - Hidden Item on small rock up Waterfall (Rock Smash)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)| AND |HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge| AND (|Dowsing Machine| OR {YamlDisabled(dowsing_machine)})"
+  },
+  {
+    "name": "Route 15 - Item up Waterfall North of river (Rock Smash)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)| AND |HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "name": "Route 15 - Hidden Item on wall of alcove South of East bridge (Surf)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 15 - Item past cracked wall NE of Eastern bridge (Rock Smash)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Route 15 - Hidden Item on 2F of Eastern ruins",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 15 - Item on South side of East river from Route 16 East (Cut, Strength, Waterfall)",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge| AND |HM01 Cut| AND |Bug Badge| AND |HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "name": "Lost Hotel Route 15 - Item at end of first hall",
+    "region": "Dendimille",
+    "category": [
+      "Lost Hotel", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Lost Hotel Route 15 - Learn Cosmic Flip from skate boss (Skates)",
+    "region": "Lost Hotel Past Skater Boss",
+    "category": [
+      "Lost Hotel", "Async", "Skate Tricks"
+    ],
+    "requires": "|@Skate Tricks:5|"
+  },
+  {
+    "name": "Lost Hotel Route 15 - Item East of skate boss after learning all tricks (Skates)",
+    "region": "Lost Hotel Past Skater Boss",
+    "category": [
+      "Lost Hotel", "Async", "Skate Tricks"
+    ],
+    "requires": "|@Skate Tricks:5|"
+  },
+  {
+    "name": "Lost Hotel Route 15 - Item past cracked wall East of skate boss (Skates)",
+    "region": "Lost Hotel Past Skater Boss",
+    "category": [
+      "Lost Hotel", "Async", "Skate Tricks"
+    ],
+    "requires": "|@Skate Tricks:5| AND |TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Lost Hotel Route 16 - Item past middle cracked wall (Strength)",
+    "region": "Dendimille",
+    "category": [
+      "Lost Hotel", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Lost Hotel Route 16 - Roller Skater in SW (Strength)",
+    "region": "Dendimille",
+    "category": [
+      "Lost Hotel", "NPC Items", "Async"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Lost Hotel Route 16 - Item in West between cracked walls (Strength)",
+    "region": "Dendimille",
+    "category": [
+      "Lost Hotel", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 16 East - Hidden Item in hotel ruins 2F in NW corner",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge| AND (|Dowsing Machine| OR {YamlDisabled(dowsing_machine)})"
+  },
+  {
+    "name": "Route 16 East - Item past Cut bush just West of hotel ruins",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 16 East - Hidden Item in leaf pile in SE",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge| AND (|Dowsing Machine| OR {YamlDisabled(dowsing_machine)})"
+  },    
+  {
+    "name": "Route 16 East - Item in leaf pile in SE corner",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 16 East - Berry from berry tree",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async", "Berry Trees"
+    ],
+    "requires": "|HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 16 West - Super Rod from Fisherman in shack",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|Being Cool Enough To Be Able To Go To Route 15| OR (((|Voltage Badge| AND |Fairy Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License|)) AND |Cliff Badge| AND |HM04 Strength|)"
+  },
+  {
+    "name": "Route 16 West - Item SE of Fishing shack past Strength rock",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "(|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|) OR (((|Voltage Badge| AND |Fairy Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License|)) AND |Cliff Badge| AND |HM04 Strength|)"
+  },
+  {
+    "name": "Route 16 West - Hidden Item SE of shack past Strength rock on small rock",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND ((|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|) OR (((|Voltage Badge| AND |Fairy Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License|)) AND |Cliff Badge| AND |HM04 Strength|))"
+  },
+  {
+    "name": "Route 16 - Hidden Item left of Fisherman on middle deck platform",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND (|Being Cool Enough To Be Able To Go To Route 15| OR (((|Voltage Badge| AND |Fairy Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License|)) AND |Cliff Badge| AND |HM04 Strength|))"
+  },  
+  {
+    "name": "Route 16 West - Item in NW corner",
+    "region": "Lumiose N",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|Being Cool Enough To Be Able To Go To Route 15| OR (((|Voltage Badge| AND |Fairy Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License|)) AND |Cliff Badge| AND |HM04 Strength|)"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Dendimille Town - Item from Artist in PC",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Dendimille Town - Hidden Item on bush SW of PC",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Dendimille Town - Item in South of farm field",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Dendimille Town - Hidden Item in center of SW plowed area in farm",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Dendimille Town - Hidden Item in NW corner on railing",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Dendimille Town - TM from Youngster in house SW of windmill",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Frost Cavern Exterior -  Item down Waterfall immediately NE",
+    "region": "Dendimille",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern Exterior - Item down Waterfall in far East",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern Exterior -  Hidden Item on short wall North of Artist",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern Exterior - Hidden Item in corner West of cave entrance",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 1F - Hidden Item on rock West of entrance",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 1F - Hidden Item in NE on North wall in middle of ice",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 1F - Item above slope accessed from 2F",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": []
+  },  
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 1F - Item in Ice Rock room accessed from 2F NW corner (Surf)",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 2F - Hidden Item on left rock in area up West stairs from 1F",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 2F - Hidden Item on rock East after first slide from 1F",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Frost Cavern 2F - Item North of Hiker in East",
+    "region": "Dendimille",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 2F - Hidden Item on fifth rock South of Battle Girl",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 2F - Item NE of SW stairs",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 2F - Item down river in SW (Surf)",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 2F - Hidden Item on East rock in hallway from 1F to 3F",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 2F - Item in room accessed from 3F East stairs",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Frost Cavern 3F - Item in middle of ice West",
+    "region": "Dendimille",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 3F - Hidden Item on rock in East next to Battle Girl",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 3F - Item in SE near stairs",
+    "category": [
+      "Frost Cavern", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 3F - Hidden Item on wall East of Abomasnow",
+    "category": [
+      "Frost Cavern", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Dendimille",
+    "name": "Frost Cavern 3F - Abomasite from Abomasnow",
+    "category": [
+      "Frost Cavern", "Mega Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Frost Cavern Backgroundsanity - Blue Berry Tree",
+    "region": "Dendimille",
+    "category": [
+      "Frost Cavern", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Frost Cavern Backgroundsanity - Iceberg",
+    "region": "Dendimille",
+    "category": [
+      "Frost Cavern", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Frost Cavern Backgroundsanity - Snow Pile",
+    "region": "Dendimille",
+    "category": [
+      "Frost Cavern", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Route 17 - Hidden Item in NW corner at dead end",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |Mamoswine License|"
+  },
+  {
+    "name": "Route 17 - Item in North",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|Mamoswine License|"
+  },
+  {
+    "name": "Route 17 - Item in SW",
+    "region": "Dendimille",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|Mamoswine License|"
+  },
+  {
+    "name": "Route 17 - Hidden Item 2 steps North of Anistar City gate",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 17 - Item North of Anistar City gate",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 17 Backgroundsanity - Blue Berry Tree",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1| AND |Mamoswine License|"
+  },
+  {
+    "name": "Route 17 Backgroundsanity - Iceberg",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1| AND |Mamoswine License|"
+  },
+  {
+    "name": "Route 17 Backgroundsanity - Snow Pile",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1| AND |Mamoswine License|"
+  },
+  {
+    "name": "Anistar City - Repeat Balls from Sina (get before Gym)",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Anistar City - TM from Hex Maniac in PC",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Anistar City - Hidden Item East of Gym",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Anistar City - Hidden Item in bush right of Sundial",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Anistar City - Hidden Item on bottom side of North bridge to Sundial",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Anistar City - Hidden Item in alley right of clothing shop",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Anistar City - TM from Psychic in house right of clothing shop",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Anistar City - Buy TM14",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Anistar City - Buy TM25",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Anistar City - Buy TM38",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Anistar City - Buy TM52",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Anistar City - Buy TM15",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Shop TMs", "Async"
+    ],
+    "requires": "|@Badges:6|"
+  },
+  {
+    "name": "Anistar City Gym - Psychic Badge",
+    "region": "Anistar",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Anistar",
+    "name": "Anistar City Gym - TM from Olympia",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Lysandre Labs",
+    "name": "Lysandre Labs - Revives from definitely not Sina and Dexio in NW room",
+    "category": [
+      "Lysandre Labs", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Lysandre Labs",
+    "name": "Lysandre Labs - TM from Grunt in West room with beds",
+    "category": [
+      "Lysandre Labs", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Lysandre Labs",
+    "name": "Lysandre Labs - Item in West room with beds",
+    "category": [
+      "Lysandre Labs", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Lysandre Labs",
+    "name": "Lysandre Labs - Item through warp NW of elevator from spin panel South of NE door",
+    "category": [
+      "Lysandre Labs", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Lysandre Labs",
+    "name": "Lysandre Labs - Item in North center room from warp North of above item",
+    "category": [
+      "Lysandre Labs", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Lysandre Labs",
+    "name": "Lysandre Labs - Item through warp panel SW of East door",
+    "category": [
+      "Lysandre Labs", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 18 - Hidden Item on bush behind route sign",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 18 - Item down ledge South of Anistar City gate",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 18 - Berry from berry tree (Cut)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async", "Berry Trees"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 18 - Item down grind rail past Cut bush (Skates)",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge| AND |Roller Skates|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 18 - Hidden Item on wall left of inverse battle house",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 18 - Item across elevated tracks SE of inverse house",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 18 - Item in corner under elevated tracks (Rock Smash)",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 18 - Hidden Item on middle rock left of elevated tracks",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 18 - Hidden Item in NE corner of flowers North of Couriway Town",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 18 West Backgroundsanity - Green Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 18 West Backgroundsanity - Purple Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 18 West Backgroundsanity - Tall Grass",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Route 18 East Backgroundsanity - Yellow Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 18 East Backgroundsanity - Mountain Spiky Rock",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Route 18 East Backgroundsanity - Round Rock",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Fire Moves:1|"
+  },
+  {
+    "name": "Terminus Cave Upper Chamber - Item in North",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": []
+  },  
+  {
+    "name": "Terminus Cave Lower Chamber - Item in center (Rock Smash)",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Terminus Cave Lower Chamber - Hidden Item on rock (Rock Smash)",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Terminus Cave B1F West - Item past Rock Smash rock SE of stairs from 1F",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B1F West - Hidden Item on rock after 2 ledges in West",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B1F West - Hidden Item on rock in NW near Smashable rock",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B1F West - Item South of bridge with pacing Hiker",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": []
+  },  
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B1F West - Item in SW corner (Rock Smash)",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B1F West - Hidden Item past Smashable rock in NE",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B2F - Hidden Item West of narrow path in West",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Terminus Cave B2F - Item in SW corner",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Terminus Cave B2F - Item in NW corner",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B2F - Item in far North (Rock Smash)",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B2F - Item in far East",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B2F - Item in central pit (Rock Smash)",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B2F - Hidden Item in SE corner of central pit (Rock Smash)",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B2F - Hidden Item behind Pokemon Rangers in SE",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B2F - Item West of Eastern stairs",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B1F East - Hidden Item on rock in NE",
+    "category": [
+      "Terminus Cave", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Terminus Cave B1F East - Item above ledge in NE",
+    "category": [
+      "Terminus Cave", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Terminus Cave Backgroundsanity - Cave Spiky Rock",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Terminus Cave Backgroundsanity - Thin Rock",
+    "region": "Snowbelle",
+    "category": [
+      "Terminus Cave", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Water Moves:1|"
+  },
+  {
+    "name": "Couriway Town - Hidden Item on bush SW of PC",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Couriway Town - Hidden Item in corner of 1st stairsEast of PC",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Couriway Town - TM from Madame at train station",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Couriway Town - Hidden Item between benches at train station",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Couriway Town - Item at train station",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Couriway Town - Hidden Item in front of South bench on pier",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Couriway Town - Beauty in Southern house for completing quiz",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Couriway Town - TM from Schoolgirl in Hotel",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Couriway Town - Hidden Item on tile of land by small Waterfalls",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Couriway Town - Item by small Waterfalls",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Couriway Town - Item up Waterfall in SE",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "name": "Route 19 - Hidden Item on rock South of route sign",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 19 - Item in jumping rock puzzle",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM03 Surf| AND |Rumble Badge|",
+    "name": "Route 19 - Hidden Item on leaves in SE of swamp (Surf)",
+    "region": "Snowbelle"
+  },
+  {
+    "name": "Route 19 - Item in SW of swamp (Surf)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM03 Surf| AND |Rumble Badge|",
+    "name": "Route 19 - Hidden Item on rock in swamp next to Ranger (Surf)",
+    "region": "Snowbelle"
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM04 Strength| AND |Cliff Badge|",
+    "name": "Route 19 - Item far North of swamp past Strength rock (Surf)",
+    "region": "Snowbelle"
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|",
+    "name": "Route 19 - Item NW of swamp up stairs (Surf)",
+    "region": "Snowbelle"
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Async", "Berry Trees"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|",
+    "name": "Route 19 - Berry from berry tree (Surf)",
+    "region": "Snowbelle"
+  },  
+  {
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|",
+    "name": "Route 19 - Item North of swamp across bridge (Surf)",
+    "region": "Snowbelle"
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}",
+    "name": "Route 19 - Hidden Item in SE corner of Easternmost flowers",
+    "region": "Snowbelle"
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": [],
+    "name": "Route 19 - Item in SE corner",
+    "region": "Snowbelle"
+  },
+  {
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}",
+    "name": "Route 19 - Hidden Item in NE corner of flowers near Snowbelle",
+    "region": "Snowbelle"
+  },
+  {
+    "region": "Snowbelle",
+    "name": "Route 19 - HM from Shauna",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 19 West Backgroundsanity - Green Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1| AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 19 West Backgroundsanity - Purple Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1| AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 19 West Backgroundsanity - Tall Grass",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1| AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 19 East Backgroundsanity - Yellow Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 19 East Backgroundsanity - Mountain Spiky Rock",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Route 19 East Backgroundsanity - Round Rock",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Fire Moves:1|"
+  },
+  {
+    "name": "Snowbelle City - TM from Battle Girl in left house North of PC",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Snowbelle City - Hidden Item in snowbank North of Gym",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Snowbelle City - Hidden Item on tree right of house SW of Gym",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Snowbelle City - Hidden Item at end of path on left of Gym",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Snowbelle City - Item in SW",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Snowbelle City Gym - Iceberg Badge",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Snowbelle City Gym - TM from Wulfric",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Cities", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 20 - Item West from Snowbelle City in grass",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 20 - Berry from berry tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async", "Berry Trees"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 20 - Item South twice from Snowbelle City",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 20 - Hidden Item South, West, South from Snowbelle on big tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 20 - Item South, West, North, West from Snowbelle (Cut)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 20 - Hidden Item South, West, North, West from Snowbelle on stump (Cut)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 20 - Hidden Item East from Pkmn Village on big tree",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 20 - Hidden Item East then West from Pkmn Village in dirt",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 20 - Hidden Item East, West, South from Pkmn Village in NE of grass",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 20 - Item East, West, South from Pkmn Village",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 20 - Item East, West, South, West from Pkmn Village (Cut)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Pokemon Village - Berry from Furfrou next to Wulfric",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Pokemon Village - Item from Fletchling next to Wulfric",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "NPC Items", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Pokemon Village - Hidden Item on tire in cener",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Pokemon Village - Item on hill in SE",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Pokemon Village - Hidden Item under empty West canopy",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Pokemon Village - Item NW of empty canopy",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Pokemon Village - Item in flowers West of river (Surf)",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Pokemon Village - Hidden Item in flowers West of river (Surf)",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Pokemon Village - Item West of river up Waterfall",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "name": "Pokemon Village Backgroundsanity - Green Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Pokemon Village Backgroundsanity - Purple Berry Tree",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Pokemon Village Backgroundsanity - Tall Grass",
+    "region": "Snowbelle",
+    "category": [
+      "Pokemon Village", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Route 21 - Item up river North of Snowbelle gate (Surf)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  {
+    "name": "Route 21 - Hidden Item on rock East of Ace Duo",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 21 - Hidden Item within Northern flowers (Strength)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 21 - Item in NW across pond (Surf, Strength)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 21 - Hidden Item NW across pond on wall (Cut, Surf, Strength)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM01 Cut| AND |Bug Badge| AND |HM03 Surf| AND |Rumble Badge| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 21 - Berry from berry tree (Cut, Surf, Strength)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Berry Trees", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge| AND |HM03 Surf| AND |Rumble Badge| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 21 - Hidden Item on rock in SW below Veteran",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Route 21 - Item in SW past Cut bush",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 21 - Item in South from Strength puzzle (Cut, Surf, Strength)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge| AND |HM03 Surf| AND |Rumble Badge| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 21 - Item in South down river (Cut, Surf, Strength)",
+    "region": "Snowbelle",
+    "category": [
+      "Mountain Kalos Routes", "Async"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge| AND |HM03 Surf| AND |Rumble Badge| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 22 - Item West of Victory Road gate down ledges",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Route 22 - Item past Cut bush in NW",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM01 Cut| AND |Bug Badge|"
+  },
+  {
+    "name": "Route 22 - Item in Chamber of Emptiness (Waterfall)",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "name": "Route 22 - Item up East Waterfall",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "name": "Route 22 - Hidden Item on West rock in Strength area (Waterfall)",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge| AND (|Dowsing Machine| OR {YamlDisabled(dowsing_machine)})"
+  },
+  {
+    "name": "Route 22 - Hidden Item on bush West of Strength rocks (Waterfall)",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes", "Hidden Items"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge| AND (|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 22 - Berry from berry tree (Surf, Waterfall)",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes", "Berry Trees"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge|"
+  },
+  {
+    "name": "Route 22 - Item from solving Strength puzzle (Waterfall, Strength)",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes"
+    ],
+    "requires": "|HM03 Surf| AND |Rumble Badge| AND |HM05 Waterfall| AND |Iceberg Badge| AND |HM04 Strength| AND |Cliff Badge|"
+  },
+  {
+    "name": "Route 22 Backgroundsanity - Green Berry Tree",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 22 Backgroundsanity - Purple Berry Tree",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Route 22 Backgroundsanity - Tall Grass",
+    "region": "Starting Zones",
+    "category": [
+      "Central Kalos Routes", "Backgroundsanity", "Annoying"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Victory Road Start - Hidden Item on rock after 1st pond",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Inside 1 - Item in SW corner",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Outside 2 - Hidden Item in rock NW of bridge",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Outside 2 - Hidden Item on bush left of North cave",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Outside 2 - Item through NW exit of Inside 2",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Inside 2 - Item in far North",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Inside 2 - Hidden Item on far North wall",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Inside 2 - Hidden Item on rock in North of rock pit (Rock Smash)",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Victory Road Inside 2 - Item 4 (Rock Smash)",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "region": "Victory Road 2",
+    "name": "Victory Road Outside 3 - Hidden Item on small rock past Strength rock",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+   {
+    "name": "Victory Road Outside 3 - Item in NW past cracked wall (Rock Smash)",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },  
+  {
+    "name": "Victory Road Outside 3 - Item behind stone altar",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Outside 3 - Max Revives from Calem/Serena",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Outside 3 - Item SW of altar past cracked wall (Rock Smash)",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": "|TM94 (Rock Smash)|"
+  },
+  {
+    "name": "Victory Road Outside 3 - Hidden Item on rock from mid West exit of Inside 3",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Outside 3 - Item North from mid West exit of Inside 3",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Inside 3 - Hidden Item between ledges West of stairs",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Inside 3 - Hidden Item on rock near NE corner",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Inside 3 - Item down narrow slope in NE",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Inside 3 - Item South of stairs",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Victory Road Outside 4 - Hidden Item on small rock South of Artist",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Outside 4 - Item up Waterfall past Hiker",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Async"
+    ],
+    "requires": "|HM05 Waterfall|"
+  },
+  {
+    "name": "Victory Road Outside 4 - Hidden Item in unwalkable grass East of Hiker (Waterfall)",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "(|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}) AND |HM05 Waterfall|"
+  },
+  {
+    "name": "Victory Road Inside - Hidden Item in center of final four torches",
+    "region": "Victory Road 2",
+    "category": [
+      "Victory Road", "Hidden Items", "Async"
+    ],
+    "requires": "|Dowsing Machine| OR {YamlDisabled(dowsing_machine)}"
+  },
+  {
+    "name": "Victory Road Interior Backgroundsanity - Cave Spiky Rock",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Victory Road Interior Backgroundsanity - Thin Rock",
+    "region": "Victory Road 1",
+    "category": [
+      "Victory Road", "Backgroundsanity", "Annoying", "Async"
+    ],
+    "requires": "|@Water Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Green Berry Tree",
+    "region": "Lumiose S",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Purple Berry Tree",
+    "region": "Lumiose S",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Yellow Berry Tree",
+    "region": "Ambrette",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Wind Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Red Berry Tree",
+    "region": "Geosenge",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Backgroundsanity - Pink Berry Tree",
+    "region": "Geosenge",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Wind Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Backgroundsanity - Blue Berry Tree",
+    "region": "Dendimille",
+    "category": [
+      "Backgroundsanity", "Basic", "Async"
+    ],
+    "requires": "|@Wind Moves:1| AND ((|Old Rod| OR |Good Rod| OR |Super Rod|) OR |Mamoswine License|)"
+  },
+  {
+    "name": "Backgroundsanity - Cave Spiky Rock",
+    "region": "Ambrette",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Mountain Spiky Rock",
+    "region": "Ambrette",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Iceberg",
+    "region": "Dendimille",
+    "category": [
+      "Backgroundsanity", "Basic", "Async"
+    ],
+    "requires": "|@Sound Moves:1| AND ((|Old Rod| OR |Good Rod| OR |Super Rod|) OR |Mamoswine License|)"
+  },
+  {
+    "name": "Backgroundsanity - Snow Pile",
+    "region": "Dendimille",
+    "category": [
+      "Backgroundsanity", "Basic", "Async"
+    ],
+    "requires": "|@Sound Moves:1| AND ((|Old Rod| OR |Good Rod| OR |Super Rod|) OR |Mamoswine License|)"
+  },
+  {
+    "name": "Backgroundsanity - Sand Pile",
+    "region": "Geosenge",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Sound Moves:1| AND (|Old Rod| OR |Good Rod| OR |Super Rod|)"
+  },
+  {
+    "name": "Backgroundsanity - Mossy Rock",
+    "region": "Glittering Cave",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Sound Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Round Rock",
+    "region": "Ambrette",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Fire Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Thin Rock",
+    "region": "Ambrette",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Water Moves:1|"
+  },
+  {
+    "name": "Backgroundsanity - Tall Grass",
+    "region": "Lumiose S",
+    "category": [
+      "Backgroundsanity", "Basic"
+    ],
+    "requires": "|@Grass Moves:1|"
+  },
+  {
+    "name": "Defeat Zygarde at Terminus Cave",
+    "region": "Snowbelle",
+    "victory": true,
+    "category": [
+      "Terminus Cave",
+      "(Goal)"
+    ],
+    "requires": "|@Badges:8| AND |HM03 Surf| AND |HM04 Strength|"
+  }
+]

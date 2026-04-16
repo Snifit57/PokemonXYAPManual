@@ -1,0 +1,19 @@
+{
+    "Async": {"hidden": true},
+    "X Exclusive": {"hidden": true},
+    "Y Exclusive": {"hidden": true},
+    "X Exclusive Megas": {"hidden": true},
+    "Y Exclusive Megas": {"hidden": true},	
+    "Hidden Items": {"hidden": true},
+    "NPC Items": {"hidden": true},
+    "Shop TMs": {"hidden": true},
+    "Berry Trees": {"hidden": true},
+    "Annoying": {"hidden": true},
+    "Basic": {"hidden": true},
+	"Megas": {"hidden": true},
+	"Rare Megas": {"hidden": true},
+	"Mega Items": {"hidden": true},	
+	"Roller Skates": {"hidden": true},
+    "Skate Tricks": {"hidden": true},
+	"Whatever": {"hidden": true}	
+}

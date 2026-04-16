@@ -1,0 +1,102 @@
+{
+  "Starting Zones": {
+    "starting": true,
+    "connects_to": [
+      "Lumiose S",
+      "Lumiose N",
+      "Ambrette",
+      "Geosenge",
+      "Shalour",
+      "Coumarine",
+      "Laverre",
+      "Dendimille",
+      "Anistar",
+      "Snowbelle",
+      "Victory Road 1"
+    ],
+    "requires": []
+  },
+  "Lumiose S": {
+    "connects_to": [],
+    "requires": "|Bug Badge| OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License| AND ((|Voltage Badge| AND |Fairy Badge|) OR (|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|)))"
+  },
+  "Lumiose N": {
+    "connects_to": [
+      "Lysandre Labs"
+    ],
+    "requires": "(|Bug Badge| AND |Lumiose City Power|) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License| AND ((|Voltage Badge| AND |Fairy Badge|) OR (|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|))) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|)"
+  },
+  "Ambrette": {
+    "connects_to": [
+      "Glittering Cave"
+    ],
+    "requires": "(|Bug Badge| AND |Poke Flute|) OR (|Lumiose City Power| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License| AND (|Voltage Badge| OR (|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|)))))"
+  },
+  "Glittering Cave": {
+    "connects_to": [],
+    "requires": "|Rhyhorn License|"
+  },
+  "Geosenge": {
+    "connects_to": [],
+    "requires": "(|Bug Badge| AND |Poke Flute| AND ((|HM03 Surf| AND |Rumble Badge|) OR |Rhyhorn License|)) OR (|Lumiose City Power| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License| AND (|Voltage Badge| OR (|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|)))))"
+  },
+  "Shalour": {
+    "connects_to": [],
+    "requires": "(|Bug Badge| AND |Poke Flute| AND |Cliff Badge| AND ((|HM03 Surf| AND |Rumble Badge|) OR |Rhyhorn License|)) OR (|Lumiose City Power| AND |HM03 Surf| AND |Rumble Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License| AND (|Voltage Badge| OR (|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|)))))"
+  },
+  "Coumarine": {
+    "connects_to": [
+      "Azure Bay",
+      "Power Plant"
+    ],
+    "requires": "(|Bug Badge| AND |Poke Flute| AND |Cliff Badge| AND |HM03 Surf| AND |Rumble Badge| AND |Roller Skates|) OR (|Lumiose City Power| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License| AND (|Voltage Badge| OR (|HM04 Strength| AND |Cliff Badge| AND |Being Cool Enough To Be Able To Go To Route 15|)))))"
+  },
+  "Azure Bay": {
+    "connects_to": [],
+    "requires": "|HM03 Surf| AND |Rumble Badge|"
+  },
+  "Power Plant": {
+    "connects_to": [],
+    "requires": "|Power Plant Pass|"
+  },
+  "Laverre": {
+    "connects_to": [
+      "Poke Ball Factory"
+    ],
+    "requires": "(|Voltage Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License| AND |Fairy Badge|)"
+  },
+  "Poke Ball Factory": {
+    "connects_to": [],
+    "requires": "(|Fairy Badge|)"
+  },
+  "Dendimille": {
+    "connects_to": ["Lost Hotel Past Skater Boss"],
+    "requires": "(|Voltage Badge| AND |Fairy Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge| AND |Mamoswine License|)"
+  },
+  "Anistar": {
+    "connects_to": [],
+    "requires": "(|Voltage Badge| AND |Fairy Badge| AND |Mamoswine License| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR (|Being Ready To Tackle What Lies Beyond Here| AND |Psychic Badge|)"
+  },
+  "Snowbelle": {
+    "connects_to": [],
+    "requires": "(|Voltage Badge| AND |Fairy Badge| AND |Mamoswine License| AND |Psychic Badge| AND ((|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|))) OR |Being Ready To Tackle What Lies Beyond Here|"
+  },
+  "Lost Hotel Past Skater Boss": {
+    "connects_to": [],
+    "requires": "|Roller Skates| AND ((|HM04 Strength| AND |Cliff Badge|) OR (|Voltage Badge| AND |Fairy Badge|) OR (|Bug Badge| AND |Lumiose City Power|) OR (|Bug Badge| AND |Poke Flute| AND |HM03 Surf| AND |Rumble Badge| AND |Cliff Badge| AND |Power Plant Pass|)"
+  },
+  "Lysandre Labs": {
+    "connects_to": [],
+    "requires": "|Psychic Badge| AND ((|Voltage Badge| AND |Fairy Badge| AND |Mamoswine License|) OR |Being Ready To Tackle What Lies Beyond Here|)"
+  },
+  "Victory Road 1": {
+    "connects_to": [
+      "Victory Road 2"
+    ],
+    "requires": "|@Badges:8| AND |HM03 Surf|"
+  },
+  "Victory Road 2": {
+    "connects_to": [],
+    "requires": "|HM04 Strength|"
+  }
+}

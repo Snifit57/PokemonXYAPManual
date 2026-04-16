@@ -1,0 +1,7 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "PokemonXY",
+  "creator": "Snifit",
+  "filler_item_name": "Rare Candy",
+  "starting_items": []
+}

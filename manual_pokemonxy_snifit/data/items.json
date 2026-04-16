@@ -1,0 +1,1656 @@
+[
+  {
+    "count": 1,
+    "name": "HM01 Cut",
+    "category": [
+      "HMs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "HM02 Fly",
+    "category": [
+      "HMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "HM03 Surf",
+    "category": [
+      "HMs", "Water Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "HM04 Strength",
+    "category": [
+      "HMs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "HM05 Waterfall",
+    "category": [
+      "HMs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Bug Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Cliff Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Rumble Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Plant Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Voltage Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Fairy Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Psychic Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Iceberg Badge",
+    "category": [
+      "Badges"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Poke Flute",
+    "category": [
+      "Key Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Lumiose City Power",
+    "category": [
+      "Key Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Rhyhorn License",
+    "category": [
+      "Pokemon Riding"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Skiddo License",
+    "category": [
+      "Pokemon Riding"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Mamoswine License",
+    "category": [
+      "Pokemon Riding", "Async"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Being Ready To Tackle What Lies Beyond Here",
+    "category": [
+      "Key Items", "Async"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Being Cool Enough To Be Able To Go To Route 15",
+    "category": [
+      "Key Items", "Async"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Power Plant Pass",
+    "category": [
+      "Key Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Dowsing Machine",
+    "category": [
+      "Key Items", "Hidden Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "TM01 (Hone Claws)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM02 (Dragon Claw)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM03 (Psyshock)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM04 (Calm Mind)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM05 (Roar)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM06 (Toxic)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM07 (Hail)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM08 (Bulk Up)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM09 (Venoshock)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM10 (Hidden Power)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM11 (Sunny Day)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM12 (Taunt)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM13 (Ice Beam)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM14 (Blizzard)",
+    "category": [
+      "TMs", "Wind Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "TM15 (Hyper Beam)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM16 (Light Screen)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM17 (Protect)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM18 (Rain Dance)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM19 (Roost)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM20 (Safeguard)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM21 (Frustration)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM22 (Solar Beam)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM23 (Smack Down)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM24 (Thunderbolt)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM25 (Thunder)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM26 (Earthquake)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM27 (Return)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM28 (Dig)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM29 (Psychic)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM30 (Shadow Ball)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM31 (Brick Break)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM32 (Double Team)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM33 (Reflect)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM34 (Sludge Wave)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM35 (Flamethrower)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM36 (Sludge Bomb)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM37 (Sandstorm)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM38 (Fire Blast)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM39 (Rock Tomb)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM40 (Aerial Ace)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM41 (Torment)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM42 (Facade)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM43 (Flame Charge)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM44 (Rest)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM45 (Attract)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM46 (Thief)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM47 (Low Sweep)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM48 (Round)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM49 (Echoed Voice)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM50 (Overheat)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM51 (Steel Wing)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM52 (Focus Blast)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM53 (Energy Ball)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM54 (False Swipe)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM55 (Scald)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM56 (Fling)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM57 (Charge Beam)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM58 (Sky Drop)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM59 (Incinerate)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM60 (Quash)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM61 (Will-O-Wisp)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM62 (Acrobatics)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM63 (Embargo)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM64 (Explosion)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM65 (Shadow Claw)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM66 (Payback)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM67 (Retaliate)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM68 (Giga Impact)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM69 (Rock Polish)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM70 (Flash)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM71 (Stone Edge)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM72 (Volt Switch)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM73 (Thunder Wave)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM74 (Gyro Ball)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM75 (Swords Dance)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM76 (Struggle Bug)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM77 (Psych Up)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM78 (Bulldoze)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM79 (Frost Breath)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM80 (Rock Slide)",
+    "category": [
+      "TMs", "Sound Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "TM81 (X-Scissor)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM82 (Dragon Tail)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM83 (Infestation)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM84 (Poison Jab)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM85 (Dream Eater)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM86 (Grass Knot)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM87 (Swagger)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM88 (Sleep Talk)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM89 (U-turn)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM90 (Substitute)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM91 (Flash Cannon)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM92 (Trick Room)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM93 (Wild Charge)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM94 (Rock Smash)",
+    "category": [
+      "TMs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "TM95 (Snarl)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM96 (Nature Power)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM97 (Dark Pulse)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM98 (Power-Up Punch)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM99 (Dazzling Gleam)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "TM100 (Confide)",
+    "category": [
+      "TMs"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Mega Ring",
+    "category": [
+      "Key Items", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Venusaurite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Charizardite X",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Charizardite Y",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Blastoisinite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Alakazite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Gengarite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Kangaskhanite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Pinsirite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gyaradosite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Aerodactylite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Mewtwonite X",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Mewtwonite Y",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Ampharosite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Scizorite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Heracronite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Houndoominite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Tyranitarite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Blazikenite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Gardevoirite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Mawilite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Aggronite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Medichamite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Manectite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Banettite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Absolite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Latiasite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Latiosite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Garchompite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Lucarionite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Abomasite",
+    "category": [
+      "Mega Stones", "Mega Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Old Rod",
+    "category": [
+      "Key Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Good Rod",
+    "category": [
+      "Key Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Super Rod",
+    "category": [
+      "Key Items"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Sprinklotad",
+    "category": [
+      "Key Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bike 1 (Green)",
+    "category": [
+      "Key Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bike 2 (Yellow)",
+    "category": [
+      "Key Items"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Roller Skates",
+    "category": [
+      "Key Items", "Roller Skates"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Parallel Swizzle",
+    "category": [
+      "Key Items", "Skate Tricks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Drift and Dash",
+    "category": [
+      "Key Items", "Skate Tricks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "360",
+    "category": [
+      "Key Items", "Skate Tricks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Backflip",
+    "category": [
+      "Key Items", "Skate Tricks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Cosmic Flip",
+    "category": [
+      "Key Items", "Skate Tricks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Air Cutter",
+    "category": [
+      "Backgroundsanity", "Wind Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Twister",
+    "category": [
+      "Backgroundsanity", "Wind Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Hyper Voice",
+    "category": [
+      "Backgroundsanity", "Sound Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Eruption",
+    "category": [
+      "Backgroundsanity", "Fire Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Heat Wave",
+    "category": [
+      "Backgroundsanity", "Fire Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Lava Plume",
+    "category": [
+      "Backgroundsanity", "Fire Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Muddy Water",
+    "category": [
+      "Backgroundsanity", "Water Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Water Spout",
+    "category": [
+      "Backgroundsanity", "Water Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Petal Blizzard",
+    "category": [
+      "Backgroundsanity", "Grass Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Razor Leaf",
+    "category": [
+      "Backgroundsanity", "Grass Moves"
+    ],
+    "progression": true
+  },
+  {"count": 1, "name": "Shiny Charm", "useful": true}, 
+  {"count": 1, "name": "Absorb Bulb", "category": ["Whatever"]},
+  {"count": 1, "name": "Adamant Orb", "category": ["Whatever"]},
+  {"count": 1, "name": "Aguav Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Air Balloon", "category": ["Whatever"]},
+  {"count": 1, "name": "Amaze Mulch", "category": ["Whatever"]},
+  {"count": 1, "name": "Amulet Coin", "useful": true},
+  {"count": 1, "name": "Armor Fossil"},
+  {"count": 1, "name": "Aspear Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Assault Vest", "category": ["Whatever"]},
+  {"count": 1, "name": "Balm Mushroom", "category": ["Whatever"]},  
+  {"count": 1, "name": "Big Mushroom", "category": ["Whatever"]},  
+  {"count": 3, "name": "Big Nugget", "category": ["Whatever"]},  
+  {"count": 1, "name": "Big Root"},  
+  {"count": 1, "name": "Binding Band", "category": ["Whatever"]},  
+  {"count": 1, "name": "Black Belt"},  
+  {"count": 1, "name": "Black Flute", "category": ["Whatever"]},  
+  {"count": 1, "name": "Black Glasses"},  
+  {"count": 1, "name": "Black Sludge"},  
+  {"count": 1, "name": "Blue Flute", "category": ["Whatever"]},  
+  {"count": 1, "name": "Blue Scarf", "category": ["Whatever"]},  
+  {"count": 1, "name": "Blue Shard", "category": ["Whatever"]},  
+  {"count": 1, "name": "Boost Mulch", "category": ["Whatever"]},  
+  {"count": 1, "name": "Bright Powder"},  
+  {"count": 1, "name": "Bug Gem"},  
+  {"count": 1, "name": "Burn Drive", "category": ["Whatever"]},  
+  {"count": 1, "name": "Cell Battery", "category": ["Whatever"]},    
+  {"count": 1, "name": "Charcoal"},
+  {"count": 1, "name": "Cheri Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Cherish Ball", "category": ["Whatever"]},
+  {"count": 1, "name": "Chesto Berry", "category": ["Whatever"]},  
+  {"count": 1, "name": "Chill Drive", "category": ["Whatever"]},    
+  {"count": 1, "name": "Choice Band", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Choice Scarf", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Choice Specs", "category": ["Whatever"]},
+  {"count": 1, "name": "Chople Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Claw Fossil"}, 
+  {"count": 1, "name": "Cleanse Tag"}, 
+  {"count": 1, "name": "Comet Shard", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Cover Fossil"}, 
+  {"count": 1, "name": "Damp Rock", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Dark Gem"}, 
+  {"count": 3, "name": "Dawn Stone"}, 
+  {"count": 1, "name": "Deep Sea Scale", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Deep Sea Tooth", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Destiny Knot", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Dire Hit", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Discount Coupon"}, 
+  {"count": 3, "name": "Dive Ball"}, 
+  {"count": 1, "name": "Dome Fossil"}, 
+  {"count": 1, "name": "Douse Drive", "category": ["Whatever"]},
+  {"count": 1, "name": "Draco Plate"},  
+  {"count": 1, "name": "Dragon Fang"},
+  {"count": 1, "name": "Dragon Scale", "category": ["Whatever"]},
+  {"count": 1, "name": "Dread Plate"},
+  {"count": 1, "name": "Dream Ball"},
+  {"count": 1, "name": "Dubious Disc", "category": ["Whatever"]},
+  {"count": 5, "name": "Dusk Ball"},
+  {"count": 3, "name": "Dusk Stone"},
+  {"count": 1, "name": "Earth Plate"},
+  {"count": 1, "name": "Eject Button", "category": ["Whatever"]},
+  {"count": 1, "name": "Electirizer"},
+  {"count": 1, "name": "Electric Gem"},
+  {"count": 1, "name": "Escape Rope", "category": ["Whatever"]},
+  {"count": 1, "name": "Everstone", "category": ["Whatever"]},
+  {"count": 1, "name": "Eviolite"},
+  {"count": 1, "name": "Expert Belt"},
+  {"count": 1, "name": "Fairy Gem"},
+  {"count": 1, "name": "Fast Ball"},
+  {"count": 1, "name": "Fighting Gem"},
+  {"count": 1, "name": "Figy Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Fire Gem"},
+  {"count": 3, "name": "Fire Stone"},
+  {"count": 1, "name": "Fist Plate"},
+  {"count": 1, "name": "Flame Orb", "category": ["Whatever"]},
+  {"count": 1, "name": "Flame Plate"},  
+  {"count": 1, "name": "Float Stone", "category": ["Whatever"]},
+  {"count": 1, "name": "Fluffy Tail", "category": ["Whatever"]},
+  {"count": 1, "name": "Flying Gem"},
+  {"count": 1, "name": "Focus Band", "category": ["Whatever"]},
+  {"count": 1, "name": "Focus Sash", "category": ["Whatever"]},
+  {"count": 3, "name": "Friend Ball"},
+  {"count": 1, "name": "Full Incense", "category": ["Whatever"]},
+  {"count": 1, "name": "Ghost Gem"},
+  {"count": 1, "name": "Grass Gem"},
+  {"count": 20, "name": "Great Ball"},
+  {"count": 1, "name": "Green Scarf", "category": ["Whatever"]},  
+  {"count": 1, "name": "Green Shard", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Grip Claw", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Griseous Orb", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Ground Gem"}, 
+  {"count": 1, "name": "Guard Spec", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Hard Stone", "category": ["Whatever"]},  
+  {"count": 3, "name": "Heal Ball", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Heart Scale", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Heat Rock", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Heavy Ball"}, 
+  {"count": 1, "name": "Helix Fossil"},
+  {"count": 5, "name": "Honey", "useful": true},
+  {"count": 1, "name": "Iapapa Berry", "category": ["Whatever"]},  
+  {"count": 1, "name": "Ice Gem"},  
+  {"count": 1, "name": "Icicle Plate"}, 
+  {"count": 1, "name": "Icy Rock", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Insect Plate"}, 
+  {"count": 1, "name": "Iron Ball", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Iron Plate"}, 
+  {"count": 1, "name": "Jaw Fossil"},
+  {"count": 1, "name": "Kasib Berry", "category": ["Whatever"]}, 
+  {"count": 1, "name": "King's Rock"}, 
+  {"count": 1, "name": "Lagging Tail", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Lax Incense", "category": ["Whatever"]},  
+  {"count": 3, "name": "Leaf Stone"}, 
+  {"count": 1, "name": "Leek", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Leftovers", "useful": true},
+  {"count": 1, "name": "Leppa Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Level Ball"}, 
+  {"count": 1, "name": "Life Orb", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Light Ball", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Light Clay", "category": ["Whatever"]},  
+  {"count": 3, "name": "Love Ball"}, 
+  {"count": 1, "name": "Luck Incense"}, 
+  {"count": 1, "name": "Lucky Egg", "useful": true}, 
+  {"count": 1, "name": "Lucky Punch", "category": ["Whatever"]},
+  {"count": 1, "name": "Lum Berry", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Luminous Moss", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Lure Ball"}, 
+  {"count": 1, "name": "Lustrous Orb", "category": ["Whatever"]},  
+  {"count": 3, "name": "Luxury Ball"}, 
+  {"count": 1, "name": "Macho Brace", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Magmarizer", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Magnet"},
+  {"count": 1, "name": "Mago Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Master Ball", "useful": true},   
+  {"count": 15, "name": "Max Repel", "category": ["Whatever"]},
+  {"count": 1, "name": "Meadow Plate"},   
+  {"count": 1, "name": "Mental Herb", "category": ["Whatever"]},  
+  {"count": 1, "name": "Metal Coat", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Metal Powder", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Metronome", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Mind Plate"}, 
+  {"count": 1, "name": "Miracle Seed"}, 
+  {"count": 1, "name": "Moon Ball", "category": ["Whatever"]},   
+  {"count": 3, "name": "Moon Stone"},  
+  {"count": 1, "name": "Muscle Band"},  
+  {"count": 1, "name": "Mystic Water"},  
+  {"count": 1, "name": "Nest Ball"},  
+  {"count": 1, "name": "Net Ball"}, 
+  {"count": 1, "name": "Never-Melt Ice"},   
+  {"count": 1, "name": "Normal Gem"},   
+  {"count": 8, "name": "Nugget", "category": ["Whatever"]},  
+  {"count": 1, "name": "Odd Incense", "category": ["Whatever"]},  
+  {"count": 1, "name": "Oran Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Oval Stone", "category": ["Whatever"]},  
+  {"count": 1, "name": "Park Ball", "category": ["Whatever"]},  
+  {"count": 1, "name": "Pearl", "category": ["Whatever"]},  
+  {"count": 1, "name": "Pearl String", "category": ["Whatever"]},
+  {"count": 1, "name": "Pecha Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Persim Berry", "category": ["Whatever"]},  
+  {"count": 1, "name": "Pink Scarf", "category": ["Whatever"]},  
+  {"count": 1, "name": "Pixie Plate"},   
+  {"count": 1, "name": "Plume Fossil"},  
+  {"count": 1, "name": "Poison Barb"},  
+  {"count": 1, "name": "Poison Gem"},  
+  {"count": 20, "name": "Poké Ball", "category": ["Whatever"]},  
+  {"count": 1, "name": "Poké Doll", "category": ["Whatever"]},   
+  {"count": 1, "name": "Poké Toy", "category": ["Whatever"]},  
+  {"count": 50, "name": "Potion", "category": ["Whatever"]},  
+  {"count": 1, "name": "Power Anklet", "category": ["Whatever"]},  
+  {"count": 1, "name": "Power Band", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Power Belt", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Power Bracer", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Power Herb", "category": ["Whatever"]},   
+  {"count": 1, "name": "Power Lens", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Power Weight", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Premier Ball", "category": ["Whatever"]},   
+  {"count": 1, "name": "Prism Scale", "category": ["Whatever"]},  
+  {"count": 1, "name": "Protector"},   
+  {"count": 1, "name": "Psychic Gem"},  
+  {"count": 1, "name": "Pure Incense", "category": ["Whatever"]},  
+  {"count": 5, "name": "Quick Ball"},  
+  {"count": 1, "name": "Quick Claw"},  
+  {"count": 1, "name": "Quick Powder", "category": ["Whatever"]},  
+  {"count": 1, "name": "Rare Bone", "category": ["Whatever"]},
+  {"count": 1, "name": "Rawst Berry", "category": ["Whatever"]},  
+  {"count": 1, "name": "Razor Claw"},  
+  {"count": 1, "name": "Razor Fang"},  
+  {"count": 1, "name": "Reaper Cloth", "category": ["Whatever"]},  
+  {"count": 1, "name": "Red Card", "category": ["Whatever"]},  
+  {"count": 1, "name": "Red Flute", "category": ["Whatever"]},  
+  {"count": 1, "name": "Red Scarf", "category": ["Whatever"]},   
+  {"count": 1, "name": "Red Shard", "category": ["Whatever"]},  
+  {"count": 1, "name": "Repeat Ball", "category": ["Whatever"]},  
+  {"count": 10, "name": "Repel", "category": ["Whatever"]},   
+  {"count": 1, "name": "Rich Mulch", "category": ["Whatever"]},  
+  {"count": 1, "name": "Ring Target", "category": ["Whatever"]},  
+  {"count": 1, "name": "Rock Gem", "category": ["Whatever"]},  
+  {"count": 1, "name": "Rock Incense", "category": ["Whatever"]},  
+  {"count": 1, "name": "Rocky Helmet", "category": ["Whatever"]},  
+  {"count": 1, "name": "Root Fossil", "category": ["Whatever"]},   
+  {"count": 1, "name": "Rose Incense", "category": ["Whatever"]},
+  {"count": 1, "name": "Roseli Berry", "category": ["Whatever"]}, 
+  {"count": 1, "name": "Sachet", "category": ["Whatever"]},  
+  {"count": 1, "name": "Safari Ball", "category": ["Whatever"]},  
+  {"count": 1, "name": "Safety Goggles", "category": ["Whatever"]},  
+  {"count": 1, "name": "Sail Fossil", "category": ["Whatever"]},  
+  {"count": 1, "name": "Scope Lens", "category": ["Whatever"]},   
+  {"count": 1, "name": "Sea Incense", "category": ["Whatever"]},  
+  {"count": 1, "name": "Sharp Beak", "category": ["Whatever"]},  
+  {"count": 1, "name": "Shed Shell", "category": ["Whatever"]},  
+  {"count": 1, "name": "Shell Bell", "category": ["Whatever"]},
+  {"count": 1, "name": "Sitrus Berry", "category": ["Whatever"]},    
+  {"count": 1, "name": "Sky Plate"},
+  {"count": 1, "name": "Smoke Ball", "useful": true}, 
+  {"count": 1, "name": "Smooth Rock", "category": ["Whatever"]},
+  {"count": 1, "name": "Snowball", "category": ["Whatever"]},
+  {"count": 1, "name": "Soft Sand", "category": ["Whatever"]},
+  {"count": 1, "name": "Soothe Bell", "category": ["Whatever"]},
+  {"count": 1, "name": "Spell Tag", "category": ["Whatever"]},
+  {"count": 1, "name": "Splash Plate"},
+  {"count": 1, "name": "Spooky Plate"},
+  {"count": 1, "name": "Sport Ball", "category": ["Whatever"]},  
+  {"count": 5, "name": "Star Piece", "category": ["Whatever"]},
+  {"count": 10, "name": "Stardust", "category": ["Whatever"]},
+  {"count": 1, "name": "Steel Gem", "category": ["Whatever"]},  
+  {"count": 1, "name": "Sticky Barb", "category": ["Whatever"]},
+  {"count": 1, "name": "Stone Plate"},  
+  {"count": 1, "name": "Strange Souvenir", "category": ["Whatever"]},
+  {"count": 1, "name": "Sun Stone", "category": ["Whatever"]},  
+  {"count": 15, "name": "Super Repel", "category": ["Whatever"]},
+  {"count": 1, "name": "Surprise Mulch", "category": ["Whatever"]},
+  {"count": 1, "name": "Tanga Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Thick Club", "category": ["Whatever"]},
+  {"count": 3, "name": "Thunder Stone", "category": ["Whatever"]},
+  {"count": 1, "name": "Timer Ball"},   
+  {"count": 1, "name": "Tiny Mushroom", "category": ["Whatever"]},
+  {"count": 1, "name": "Toxic Orb", "category": ["Whatever"]},
+  {"count": 1, "name": "Toxic Plate", "category": ["Whatever"]},  
+  {"count": 1, "name": "Twisted Spoon", "category": ["Whatever"]},
+  {"count": 20, "name": "Ultra Ball"},  
+  {"count": 1, "name": "Upgrade", "category": ["Whatever"]},
+  {"count": 1, "name": "Wacan Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Water Gem", "category": ["Whatever"]}, 
+  {"count": 3, "name": "Water Stone"}, 
+  {"count": 1, "name": "Wave Incense", "category": ["Whatever"]},
+  {"count": 1, "name": "Weakness Policy", "category": ["Whatever"]},
+  {"count": 1, "name": "Whipped Dream", "category": ["Whatever"]},
+  {"count": 1, "name": "White Flute", "category": ["Whatever"]},
+  {"count": 1, "name": "White Herb", "category": ["Whatever"]},
+  {"count": 1, "name": "Wide Lens", "category": ["Whatever"]},
+  {"count": 1, "name": "Wise Glasses", "category": ["Whatever"]},
+  {"count": 1, "name": "Yache Berry", "category": ["Whatever"]},
+  {"count": 1, "name": "Zap Plate"},   
+  {"count": 1, "name": "Zoom Lens", "category": ["Whatever"]},
+  {"count": 1, "name": "-1000 Pokédollars", "trap": true, "category": ["Traps"]}
+]
